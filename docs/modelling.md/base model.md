@@ -18,3 +18,6 @@ With the trapezoid ready to be extruded, I extruded it in a symmetric way, 3mm t
 With that, the wing is complete.
 
 Lastly, I applied a circular pattern of a quantity of 3 to the rocket body and the wing, resulting in a rocket body body with 3 aligned wings each 120° from the other. 
+
+![Creating the wing circular pattern](images/WhatsApp Image 2026-12-12 at 17.46.47 9.jpeg)
+![The full rocket body and wings]()
